@@ -111,6 +111,12 @@ python -m coverage run --source=src/habittracker -m pytest tests/
 python -m coverage report -m
 ```
 
+## Профилирование
+
+```bash
+python profile_check.py
+```
+
 ## Автор
 
 Шутылев Михаил Антонович
