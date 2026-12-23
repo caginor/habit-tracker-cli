@@ -84,7 +84,9 @@ def build_filters(args):
 
     return filters
 
-
+@log_calls
+@count_calls
+@measure_time
 def run(args):
     """Выполняет выбранный режим."""
     tracker = HabitTracker.from_json(args.input)
