@@ -91,12 +91,12 @@ python main.py -i data/habits.json --category здоровье --min-streak 2
 
 - `main.py` — консольный интерфейс.
 - `data/` — входные данные и результаты.
-- `src/habittracker/analyzers/` — трекер и статистика.
-- `src/habittracker/factories/` — фабрики фильтров.
-- `src/habittracker/pipeline/` — конвейер.
-- `src/habittracker/decorators/` — декораторы.
-- `src/habittracker/logger.py` — настройка журнала.
-- `tests/` — автоматические тесты.
+- `src/habittracker/analyzers/` - трекер и статистика.
+- `src/habittracker/factories/` - фабрики фильтров.
+- `src/habittracker/pipeline/` - конвейер.
+- `src/habittracker/decorators/` - декораторы.
+- `src/habittracker/logger.py` - настройка журнала.
+- `tests/` - автоматические тесты.
 
 ## Тестирование
 
