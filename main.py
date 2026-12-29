@@ -135,9 +135,12 @@ def main():
     except FileNotFoundError as error:
         logger.error("Файл не найден: %s", error)
         return 1
-    except (ValueError, OSError) as error:
+    except ValueError as error:
         logger.error("Ошибка обработки данных: %s", error)
         return 2
+    except OSError as error:
+        logger.error("Ошибка ввода-вывода: %s", error)
+        return 3
 
     logger.info("Результат сохранён: %s", args.output)
     return 0
